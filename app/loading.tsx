@@ -3,7 +3,7 @@ export default function Loading() {
     <main className="page-shell" aria-busy="true">
       <section className="hero">
         <p className="hero__eyebrow">Fresh ideas for every table</p>
-        <h1>Getting things ready...</h1>
+        <h1>Loading recipes…</h1>
         <p className="hero__description" role="status">
           Your next delicious idea is on its way.
         </p>

@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "NextBites · Quick recipes you'll actually cook",
   description:
-    "Find quick, delicious recipes you'll actually cook, with simple ingredients and clear step-by-step instructions.",
+    "Browse quick, approachable recipes with simple ingredients, cooking times, and clear step-by-step instructions.",
 };
 
 type RootLayoutProps = {
