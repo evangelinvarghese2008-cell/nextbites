@@ -1,11 +1,17 @@
 "use client";
 
+import { useEffect } from "react";
+
 type ErrorBoundaryProps = {
   error: Error & { digest?: string };
   reset: () => void;
 };
 
-export default function ErrorBoundary({ reset }: ErrorBoundaryProps) {
+export default function ErrorBoundary({ error, reset }: ErrorBoundaryProps) {
+  useEffect(() => {
+    console.error(error);
+  }, [error]);
+
   return (
     <main className="page-shell message-page" role="alert">
       <p className="hero__eyebrow">Something went wrong</p>
@@ -15,7 +21,7 @@ export default function ErrorBoundary({ reset }: ErrorBoundaryProps) {
       </p>
       <button
         className="message-page__action"
-        onClick={() => reset()}
+        onClick={reset}
         type="button"
       >
         Try again
