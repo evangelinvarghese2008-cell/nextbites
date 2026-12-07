@@ -16,7 +16,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
   const { id } = await params;
   const recipe = getRecipe(id);
 
-  if (!recipe) {
+  if (recipe === undefined) {
     notFound();
   }
 
