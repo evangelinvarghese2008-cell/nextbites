@@ -4,9 +4,9 @@ import NavBar from "./components/NavBar";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites | Discover Your Next Favorite Recipe",
+  title: "NextBites · Quick recipes you'll actually cook",
   description:
-    "Discover delicious recipes, explore cuisines, and find your next favorite meal with NextBites.",
+    "Find quick, delicious recipes you'll actually cook, with simple ingredients and clear step-by-step instructions.",
 };
 
 type RootLayoutProps = {
